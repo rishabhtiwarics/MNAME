@@ -9,7 +9,7 @@ import { useNavigate } from 'react-router-dom'
 
 export default function Home() {
   const navigate = useNavigate()
-  
+
   // Adapt old setView logic for the router
   const setView = (view) => {
     if (view === 'shop') navigate('/shop')
@@ -19,9 +19,9 @@ export default function Home() {
   return (
     <>
       <NewHero setView={setView} />
-      <ProductShowcase />
-      <ComboOffer />
       <JourneySection />
+      <ComboOffer />
+      <ProductShowcase />
       <DiscoveryMarquee />
       <InstagramSection />
     </>
