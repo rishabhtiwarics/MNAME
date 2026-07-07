@@ -1201,7 +1201,7 @@ button {
 .product-showcase {
   background: #ffffff;
   margin-left: var(--sidebar-w);
-  padding: 42px 28px;
+  padding: 60px 40px;
   display: flex;
   position: relative;
   overflow: hidden;
@@ -1223,20 +1223,19 @@ button {
 
 .product-showcase__container {
   display: flex;
-  width: 100%;
-  max-width: 1140px;
+  max-width: 1200px;
   margin: 0 auto;
-  gap: 36px;
+  gap: 20px;
   align-items: center;
 }
 
 .product-showcase__left {
-  flex: 0 0 50%;
-  max-width: 50%;
+  flex: 1;
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
   min-width: 0;
+  padding-right: 20px;
 }
 
 .product-showcase__strip-grid {
@@ -1274,12 +1273,12 @@ button {
 }
 
 .product-showcase__right {
-  flex: 0 0 50%;
-  max-width: 50%;
+  flex: 1;
   color: #17171a;
   display: flex;
   flex-direction: column;
   min-width: 0;
+  padding-left: 20px;
 }
 
 .product__eyebrow {
@@ -1509,10 +1508,20 @@ button {
   width: 100%;
 }
 
+@media (max-width: 1200px) {
+  .product-showcase__strip-grid {
+    max-width: 400px;
+    height: 340px;
+  }
+  .product__title {
+    font-size: 26px;
+  }
+}
+
 @media (max-width: 900px) {
   .product-showcase {
     margin-left: 0;
-    padding: 30px 16px;
+    padding: 40px 16px;
   }
 
   .product-showcase__container {
@@ -1525,6 +1534,9 @@ button {
     max-width: 100%;
     flex-basis: auto;
     width: 100%;
+    justify-content: center;
+    padding-left: 0;
+    padding-right: 0;
   }
 
   .product-showcase__strip-grid {
