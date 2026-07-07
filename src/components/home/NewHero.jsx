@@ -62,7 +62,7 @@ export default function NewHero({ setView }) {
       <div className="new-hero__stage">
         <video
           className="new-hero__video"
-          src='/Hero Section (1).mp4'
+          src='/bgvideo.mp4'
           autoPlay
           muted
           loop
