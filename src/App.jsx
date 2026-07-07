@@ -7,10 +7,12 @@ import Login from './pages/auth/Login'
 import Register from './pages/auth/Register'
 import ForgotPassword from './pages/auth/ForgotPassword'
 import Header from './components/common/Header'
+import ScrollProgressIndicator from './components/common/ScrollProgressIndicator'
 
 export default function App() {
   return (
     <Router>
+      <ScrollProgressIndicator />
       <Routes>
         {/* Routes with Sidebar */}
         <Route element={<MainLayout />}>
