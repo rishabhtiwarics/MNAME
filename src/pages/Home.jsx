@@ -19,9 +19,9 @@ export default function Home() {
   return (
     <>
       <NewHero setView={setView} />
-      <JourneySection />
-      <ComboOffer />
       <ProductShowcase />
+      <ComboOffer />
+      <JourneySection />
       <DiscoveryMarquee />
       <InstagramSection />
     </>
